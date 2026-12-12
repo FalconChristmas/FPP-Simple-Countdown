@@ -139,7 +139,6 @@ function ScrollText($host="127.0.0.1", $model, $msg, $Position, $Font, $FontSize
     $args[] = "" . $Duration;
     $args[] = $msg;
     $data["args"] = $args;
-    echo json_encode($data);
     $data = json_encode($data);
     
     if ($host == "") {
